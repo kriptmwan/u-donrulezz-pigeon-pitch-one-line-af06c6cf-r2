@@ -2,9 +2,9 @@
 // Writes the entry: one line, at most 200 characters, in English — the
 // elevator pitch a city pigeon gives investors for its startup.
 //
-// The pitch (112 characters):
-//   CooEats: the only food delivery where the driver eats your order,
-//   rates you five stars, and still expects a tip.
+// The pitch (115 characters):
+//   PigeonAir: 10,000 years of city flight, zero crashes, and we work
+//   for breadcrumbs — seed us before the seagulls do.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const MAX_CHARS = 200;
@@ -12,7 +12,7 @@ const OUT_DIR = "/output";
 const OUT_FILE = `${OUT_DIR}/entry.txt`;
 
 const PITCH =
-  "CooEats: the only food delivery where the driver eats your order, rates you five stars, and still expects a tip.";
+  "PigeonAir: 10,000 years of city flight, zero crashes, and we work for breadcrumbs — seed us before the seagulls do.";
 
 // Count code points (not UTF-16 units) so every character counts once,
 // the same way the gate measures the entry.
